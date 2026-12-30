@@ -7,7 +7,7 @@ MSc student in Computer Science at Sapienza University of Rome, graduating in Ja
 
 My Master's thesis is *Energy Optimization of HVAC Systems via Reinforcement Learning*. Its content is under NDA, so code and results are not public. My Bachelor's thesis (Tor Vergata, 110/110) was on tabulation hashing: theoretical properties and experimental performance.
 
-## Selected AI projects
+## Selected projects
 
 | Project | What it is |
 |---|---|
