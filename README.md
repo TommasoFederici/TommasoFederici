@@ -12,8 +12,8 @@ My Master's thesis is *Energy Optimization of HVAC Systems via Reinforcement Lea
 | Project | What it is |
 |---|---|
 | [Zero-Shot Text Restoration](https://github.com/TommasoFederici/Zero-Shot-text-Restoration-via-Masked-Diffusion-Model) | Masked diffusion vs. autoregressive language models at filling gaps in text, compared over 2,400 restorations. Individual project. |
-| [Emotion Control in MusicGen](https://github.com/TommasoFederici/Emotion-Control-in-MusicGen-via-Steering) | Makes generated music sound happier or sadder by steering the model's activations, with no fine-tuning. Checked with a blind listening test. |
-| [XAI for Skin Cancer Classification](https://github.com/TommasoFederici/XAI-for-Skin-Cancer-Classification) | A standard ResNet-50 vs. an inherently interpretable B-cos version on HAM10000. |
+| [Emotion Control in MusicGen](https://github.com/TommasoFederici/Emotion-Control-in-MusicGen-via-Steering) | Makes generated music sound happier or sadder by steering the model's activations, with no fine-tuning. Checked with a blind listening test. Group project. |
+| [XAI for Skin Cancer Classification](https://github.com/TommasoFederici/XAI-for-Skin-Cancer-Classification) | A standard ResNet-50 vs. an inherently interpretable B-cos version on HAM10000. Group project. |
 | [Audio Style Transfer](https://github.com/francescobrigante/Audio-Style-Transfer) | Transfers style between piano and violin while keeping the musical content, with separate transformer encoders for style and content and adversarial training. Group project. |
 
 ## Other projects
