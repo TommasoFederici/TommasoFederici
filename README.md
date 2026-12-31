@@ -1,6 +1,6 @@
-# Hi, I'm Tommaso
+# 1. Introduction
 
-MSc student in Computer Science at Sapienza University of Rome, graduating in January 2027. My two main areas are:
+Hi, I'm Tommaso, an MSc student in Computer Science at Sapienza University of Rome, graduating in January 2027. My two main areas are:
 
 - **Artificial intelligence:** advanced machine learning, deep learning, natural language processing, computer vision
 - **Algorithms:** advanced algorithms, computational complexity, graph theory, network algorithms, cryptography, big data computing
