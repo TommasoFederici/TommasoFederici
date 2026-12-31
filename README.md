@@ -19,7 +19,7 @@ My Master's thesis is *Energy Optimization of HVAC Systems via Reinforcement Lea
 ## Other projects
 
 - **University:** [Biometric Systems](https://github.com/TommasoFederici/Biometric-Systems-project-Federici-Fornetti-2025) (age and gender recognition from faces), [Wall-E](https://github.com/Lorenzinco/Wall-E) (waste detection with YOLO11), [Splash!](https://github.com/Luciaforn/Splash_HCIW_2025) (an ESP32 device and app that track the temperature of your drink)
-- **Games:** [Lupus in Fabula](https://github.com/TommasoFederici/Lupus-in-Fabula), a real-time multiplayer party game ([play](https://lupus-in-fabula-rimasto.netlify.app/), in Italian)
+- **Games:** [Lupus in Fabula](https://github.com/TommasoFederici/Lupus-in-Fabula), a real-time multiplayer party game ([play](https://lupus-in-fabula-rimasto.netlify.app/), in Italian); [Cantastorie](https://github.com/TommasoFederici/cantastorie-la-pagina-perduta), a short pixel art RPG between Pokémon and D&D, made with Claude ([play](https://cantastorie-la-pagina-perduta.netlify.app/), in Italian)
 - **Website:** [francescalupipsicologa.it](https://francescalupipsicologa.it/), designed and built for a psychologist
 
 ## Tools
